@@ -1,0 +1,33 @@
+{
+  "upstream": {
+    "repository": "https://github.com/BZLZHH/NG-GL4ES",
+    "revision": "6e153a1622a8d9ef903f7975aafbef2453571bab"
+  },
+  "submodules": {
+    "3rdparty/glslang": {
+      "repository": "https://github.com/KhronosGroup/glslang",
+      "revision": "7099c123729e02f81d70559e79ee4360096fdfe5"
+    },
+    "3rdparty/SPIRV-Cross": {
+      "repository": "https://github.com/KhronosGroup/SPIRV-Cross",
+      "revision": "adec7acbf41a988713cdb85f93f26c8ca5ea863e"
+    }
+  },
+  "toolchain": {
+    "ndk": "28.2.13676358",
+    "cmake": "3.22.1",
+    "buildTools": "35.0.0",
+    "platform": 35
+  },
+  "patchSeries": [
+    "R0.4.5-sampler-boundary.patch",
+    "R0.4.5-framebuffer-delete.patch"
+  ],
+  "testedQa2": {
+    "apkSha256": "87930b2c304b03c9e759d7bd5bb73f554573f2328c4edb95fd014ed8103bc176",
+    "libraries": {
+      "arm64-v8a": "f59f4c7ba4431402216e35d540d84447cb5829ee721822f6495df9138f69090d",
+      "x86_64": "e3ce39cf1d94d5bb316d65e6d503df588628b48c79a46b1404d270058d1afcd7"
+    }
+  }
+}

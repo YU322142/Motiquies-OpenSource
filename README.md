@@ -8,6 +8,8 @@ Motiquies 的定制修复、兼容层、数据迁移和构建工具。目标是�
 
 完整范围与逐项验收条件见[全部定制复现标准](docs/COMPLETE-REPRODUCTION.md)，当前不足见[缺口清单](docs/REPRODUCTION-GAPS.md)。
 
+[Motiquies Krypton Android](modules/krypton-android/) 提供 Zalith 渲染器插件的补丁、依赖锁和构建指引。签名 APK 在 [渲染器发布页](https://github.com/YU322142/Motiquies-OpenSource/releases/tag/krypton-android-v1.0.0) 提供。
+
 ## 构建
 
 每个模块有自己的 README、许可证、依赖锁与构建入口。原始 Minecraft、NeoForge 和第三方模组由使用者从合法来源获得；本仓库不托管游戏、整合包、第三方 JAR、世界或玩家数据。

@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.motiquies.kryptoncompat" android:versionCode="10000" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <application android:label="Motiquies Krypton 1.0" android:hasCode="false"
+        android:extractNativeLibs="true" android:allowBackup="false">
+        <meta-data android:name="fclPlugin" android:value="true" />
+        <meta-data android:name="zalithRendererPlugin" android:value="true" />
+        <meta-data android:name="renderer" android:value="motiquies_krypton_10:libng_gl4es.so:libEGL.so" />
+        <meta-data android:name="des" android:value="Motiquies Krypton 1.0" />
+        <meta-data android:name="minMCVer" android:value="1.21.1" />
+        <meta-data android:name="maxMCVer" android:value="1.21.1" />
+        <meta-data android:name="pojavEnv"
+            android:value="POJAV_RENDERER=opengles3:LIBGL_ES=3:LIBGL_GL=31:LIBGL_USE_MC_COLOR=1:LIBGL_NORMALIZE=1:LIBGL_NOERROR=1" />
+        <activity android:name="android.app.Activity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

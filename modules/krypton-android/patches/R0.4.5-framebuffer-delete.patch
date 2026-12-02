@@ -1,0 +1,37 @@
+--- a/src/gl/framebuffers.c
++++ b/src/gl/framebuffers.c
+@@ -169,14 +169,20 @@
+                             tex->renderstencil = 0;
+                         }
+                     }
+-                    if (glstate->fbo.current_fb == fb) {
+-                        glstate->fbo.current_fb = 0;
+-                    }
++                    // Deleting a bound FBO restores the default binding for that target.
++                    LOAD_GLES2_OR_OES(glBindFramebuffer);
+                     if (glstate->fbo.fbo_read == fb) {
+-                        glstate->fbo.fbo_read = 0;
++                        gles_glBindFramebuffer(GL_READ_FRAMEBUFFER, glstate->fbo.mainfbo_fbo);
++                        glstate->fbo.fbo_read = glstate->fbo.fbo_0;
++                        glstate->fbo.internal = 0;
+                     }
+                     if (glstate->fbo.fbo_draw == fb) {
+-                        glstate->fbo.fbo_draw = 0;
++                        gles_glBindFramebuffer(GL_DRAW_FRAMEBUFFER, glstate->fbo.mainfbo_fbo);
++                        glstate->fbo.fbo_draw = glstate->fbo.fbo_0;
++                        glstate->fbo.internal = 0;
++                    }
++                    if (glstate->fbo.current_fb == fb) {
++                        glstate->fbo.current_fb = glstate->fbo.fbo_0;
+                     }
+                     free(fb);
+                     kh_del(framebufferlist_t, glstate->fbo.framebufferlist, k);
+@@ -185,7 +191,7 @@
+         }
+     }
+ 
+-    if (globals4es.recyclefbo) {
++    if (globals4es.recyclefbo && glstate->fbo.old) {
+         DBG(SHUT_LOGD("Recycling %i FBOs\n", n);)
+         noerrorShim();
+         if (glstate->fbo.old->cap == 0) {

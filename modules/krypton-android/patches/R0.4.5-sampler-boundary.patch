@@ -1,0 +1,12 @@
+diff --git a/src/gl/samplers.c b/src/gl/samplers.c
+--- a/src/gl/samplers.c
++++ b/src/gl/samplers.c
+@@ -101,7 +101,7 @@
+ 
+ void gl4es_glBindSampler(GLuint unit, GLuint sampler) {
+     DBG(SHUT_LOGD("gl4es_glBindSampler(%u, %u)\n", unit, sampler);)
+-    if (unit > hardext.maxtex) {
++    if (unit >= hardext.maxtex) {
+         errorShim(GL_INVALID_VALUE);
+         return;
+     }

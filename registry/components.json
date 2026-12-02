@@ -343,6 +343,19 @@
       ],
       "upstreamModOrBinaryPublicationApproved": false,
       "gameReleaseApproval": false
+    },
+    {
+      "path": "modules/krypton-android",
+      "role": "android-client-renderer",
+      "license": "MIT for Motiquies and NG-GL4ES; upstream and NDK notices supplied separately",
+      "runtimeComparison": "Released arm64-v8a and x86_64 libraries match QA2 byte-for-byte. APK identity, discovery metadata, signing and display version changed.",
+      "knownGaps": [
+        "Release APK needs device regression; prior player-confirmed QA2 uses the same native libraries.",
+        "Fresh source build exports and ABI match QA2, but native binaries are not byte-identical."
+      ],
+      "sourceStatus": "reviewed-source-patches-and-build-lock",
+      "buildStatus": "fresh-source-build-succeeded-for-both-abis; signed-apk-uses-tested-native-payload",
+      "gameReleaseApproval": false
     }
   ],
   "upstreamPack": {
