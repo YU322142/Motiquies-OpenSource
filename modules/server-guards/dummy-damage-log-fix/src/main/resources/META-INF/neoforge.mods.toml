@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="motiquies_dummy_quiet"
+version="0.1.0"
+displayName="Motiquies Dummy Damage Log Fix"
+description="Suppresses the unconditional damage source print in Powerful Dummy DPS feedback."
+
+[[mixins]]
+config="motiquies-dummy-quiet.mixins.json"
+
+[[dependencies.motiquies_dummy_quiet]]
+modId="powerful_dummy"
+type="required"
+versionRange="[21-0.0.9-hotfix],[21-0.0.10]"
+ordering="AFTER"
+side="SERVER"
