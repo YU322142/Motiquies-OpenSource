@@ -40,6 +40,8 @@ python build_production.py --sdk-root <external-sdk> --java-home <jdk21> --outpu
 
 The client output is `mapsyncer-motiquies-snapshot-neoforge-1.21.1.jar`, SHA-256 `7cc91a38f549e4eb411210cf02ff65ee08f80251e0d434d83da68a2657ddfbfe`. The build checks the synthetic 70,583-entry request and writes a receipt. Both exact reconstruction paths were tested with Windows, Temurin `21.0.10+7` and Python `3.14.6` using zlib `1.3.1.zlib-ng`. Historical output retains the original archive entry order, timestamps, compression and notices for byte comparison. Distribute corresponding source and license notices if distributing a rebuilt GPL binary. See [production source and output provenance](PRODUCTION-PROVENANCE.json).
 
+Both hashes also match the corresponding JARs in the Motiquies 3.4.0-Beta1 client and server overlay.
+
 ## Offline SDK and deterministic build
 
 Python 3.10+ standard library and an installed Java 21 JDK are required. Windows is tested; JDK executable selection also supports Linux names, but Linux has not been exercised. Builds download nothing and run no game. Supply legally obtained matching dependencies outside this source repository. `dependencies.lock.json` lists every used compile/runtime classpath archive in order, by relative path and SHA-256; unlisted SDK JARs are not selected. A nested dependency has both outer archive and member SHA-256 locked. Original archives remain read-only and all output, generated test files, extracted dependencies and bytecode must be outside repository and SDK.

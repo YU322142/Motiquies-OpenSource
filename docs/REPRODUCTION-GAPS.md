@@ -35,4 +35,4 @@
 
 ## 已补齐的构建缺口
 
-- MapSyncer 已从固定 GPL 上游源码及原版 JAR 复建空地图快照修复、续传分包和限速改动。产物与 11 月 21 日生产参考的 SHA-256 一致，371 个条目逐一比对。Beta3、Beta4 客户端迁移使用的 MapSyncer 编译输入也已复建，307 个条目逐一比对。原版依赖按锁定记录从仓库外获取。实服吞吐与整套地图发布流程的验收独立记录。[构建与指纹](../modules/mapsync-hybrid-server/README.md#november-2026-production-server-and-client-snapshot)
+- MapSyncer 已从固定 GPL 上游源码及原版 JAR 复建空地图快照修复、续传分包和限速改动。服务端产物与 11 月 21 日生产参考及 3.4.0-Beta1 的服务端覆盖包一致，371 个条目逐一比对。客户端产物与 3.4.0-Beta1 中的对应组件一致，307 个条目逐一比对，也是 Beta3 和 Beta4 迁移模块使用的编译输入。原版依赖按锁定记录从仓库外获取。实服吞吐与整套地图发布流程的验收独立记录。[构建与指纹](../modules/mapsync-hybrid-server/README.md#november-2026-production-server-and-client-snapshot)
