@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "license": "GPL-3.0-only",
+  "upstreamSourceCommit": "04e5d9c542d5fd0e56fb63b3be87f0dba3091a47",
+  "originalBeta2JarSha256": "7e96f19dc703fe1a8c22b7deea8144e2b69c3632b3afc591d2bb84024f8c184a",
+  "stage6iPublicBaselineCommit": "6639545f1e203b1b77cd5bdb45dc00233b4ecb19",
+  "historicalStage6iJarSha256": "4546ac072a6c212d727c417044595d0c65194c8ec615326782f9be4183e6bdd5",
+  "stage6iEntryManifestSha256": "03cf6482080d92dcb851a2c014d5529ec21939bd5335a9a08c3b96ed99e854e8",
+  "stage6iReferenceEntriesCompared": 370,
+  "server": {
+    "emptySnapshotSha256": "79d51f768dab2b35b2a05ea06548e822c999f6a37009093557c2f96b76ebf90f",
+    "resumeScaleSha256": "cf30296c777b8f0020663b5e8611574d64200bdf2a850b39258d529e656e1551",
+    "productionReferenceDate": "2026-11-21",
+    "referenceSha256": "494940d5a2eebb3df760d91ef7342acb708ff32dc55520b90828001839feae8d",
+    "freshBuildsMatchingReference": 2,
+    "referenceEntriesCompared": 371,
+    "tests": {
+      "nativeEmptySnapshot": "pass",
+      "syntheticMultipartEntries": 70583,
+      "syntheticMultipartParts": 253,
+      "rateProfiles": [
+        "default",
+        "raised",
+        "bounded-total",
+        "max-clamp",
+        "invalid"
+      ]
+    }
+  },
+  "client": {
+    "legacySnapshotSha256": "eb8f12b8b083a13a21bd71145c8ab4c5f2be6046fe2c942d146292ceaa61afe3",
+    "referenceSha256": "7cc91a38f549e4eb411210cf02ff65ee08f80251e0d434d83da68a2657ddfbfe",
+    "freshBuildsMatchingReference": 2,
+    "referenceEntriesCompared": 307,
+    "tests": {
+      "syntheticMultipartEntries": 70583,
+      "syntheticMultipartParts": 253
+    },
+    "migrationCompileClassesMatchingBeta4": 92
+  },
+  "toolchain": {
+    "os": "Windows",
+    "java": "Eclipse Temurin 21.0.10+7",
+    "javacExecutableSha256": "5b36da4d2778bbd20afbc9d4b686b11488d7dd4a55a4bb003e6a97fd4b45bda7",
+    "python": "3.14.6",
+    "zlibRuntime": "1.3.1.zlib-ng"
+  },
+  "sourceHistory": {
+    "legacySnapshot": "November 7 archived Motiquies source producer. The public builder reuses the original upstream transforms in legacy snapshot mode.",
+    "emptySnapshot": "Stage6i native MCA regression fix. The producer recreates the single source substitution and recompiles it.",
+    "resumeScale": "November 19 archived Motiquies client and server overlay source and probes, retained in maintenance commit cae632cb5ac94b9457aa6ac47c5904e8dfd068fc. Probes now generate synthetic metadata.",
+    "rateLimit": "November 21 archived Motiquies download controller and rate-profile fixture. The compiled controller change consists of two class entries."
+  },
+  "sourceFilesSha256": {
+    "build_mapsync.py": "b323412cbd89d9aafbfa57159f55e1cc3f87616c6c139ca7a9da30bd29c05592",
+    "build_production.py": "dc089b48a1d85ad715af9c221268de73c94b1ae5e12f26764bd732a8f7109b39",
+    "production-src/DownloadController.java": "b5663c31de75c816e2a3b208c0f25eeb06eb6fda111b438ceceb38c80d0d1628",
+    "production-src/MapSyncerCommandLogic.java": "b27709b6a1af306def61350a65ed03689b06d6554ec8b1ccd24a9fac17a9869c",
+    "production-src/ServerSyncHandlerLogic.java": "6cb073135605e67875f5fc7c0e232fe8d26f210f450070b785dfc14a443dc922",
+    "production-src/SyncMetadataParts.java": "1c3099b7a3c38fa30d4126ee002dbf25e809e5bf2af8f532c88de4bfdd2d1b0b",
+    "production-src/SyncRequestPayload.java": "3a9b606441de02eda0bb311d812fda15505156ef112c350d1c26deebbc0ad2ab",
+    "production-tests/DownloadRateProfileTest.java": "f1ec83e2d39bd899600a8bf9afc01d5ad3983e386d4fced23eb7f0861ec7308c",
+    "production-tests/NativeMetadataAssemblyProbe.java": "e41cbaa983d282884c5973c824864bac5737f25e3b9ef150f1209e63d8afdcd7",
+    "production-tests/NativeMetadataCapacityProbe.java": "19dfc4df3e543b698a2ffbc4bca2bd128282ad92c4491cf51be7e24808d057b6",
+    "production-tests/SavedRegionSnapshotTest.java": "875b873b25c6aa7c95a6ad6387b7e30816ef1a64d09e3cfc116fd9f77746752a"
+  },
+  "gameExecuted": false,
+  "deploymentPerformed": false
+}

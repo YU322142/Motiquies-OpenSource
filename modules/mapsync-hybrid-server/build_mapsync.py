@@ -21,7 +21,7 @@ def replace_once(source: str, old: str, new: str) -> str:
     return source.replace(old, new, 1)
 
 
-def build_sources(upstream: Path, output_root: Path) -> list[Path]:
+def build_sources(upstream: Path, output_root: Path, *, legacy_snapshot: bool = False) -> list[Path]:
     src = output_root / "generated-sources"
     src.mkdir(parents=True, exist_ok=True)
     common = "libs/common/src/main/java/com/mapsyncer"
@@ -161,9 +161,14 @@ def build_sources(upstream: Path, output_root: Path) -> list[Path]:
     handlers["ServerSyncHandlerLogic"] = replace_once(
         handlers["ServerSyncHandlerLogic"], "        if (genCache != null) genCache.save();",
         "        if (genCache != null && !published) genCache.save();")
-    from policy_patch import apply_policy
-    apply_policy(handlers, upstream)
-    result = [p for p in (ROOT / "patchsrc").rglob("*.java") if "client" not in p.parts]
+    if legacy_snapshot:
+        result = [ROOT / "patchsrc/com/mapsyncer" / name for name in (
+            "client/MotiquiesRegionPolicy.java", "server/PublishedMapCache.java",
+        )]
+    else:
+        from policy_patch import apply_policy
+        apply_policy(handlers, upstream)
+        result = [p for p in (ROOT / "patchsrc").rglob("*.java") if "client" not in p.parts]
     for name, data in handlers.items():
         path = src / (name + ".java")
         path.write_text(data, encoding="utf-8", newline="\n")

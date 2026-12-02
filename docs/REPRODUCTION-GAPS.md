@@ -16,7 +16,6 @@
 | 全部定制改动 | 仍在逐项核对来源、输入、实际输出和许可证；未审部分不能假设为原版或已复现 |
 | Mechanomania 上游 | 已确认它是重要来源；准确基线版本/原包指纹、上游自带定制与后续差异，以及已公开组件的归属复核仍待逐项闭合，不能统一标为 Motiquies 原创或套用根 MIT |
 | 依赖获取 | 已锁定编译输入；生成式 SDK 已通过[两台全新 Windows 实际复现](SDK-COLD-REPRODUCTION-20261117.md)；其他定制底座的合法获取路线仍逐项核实 |
-| Beta3 生产 MapSyncer | 公开混合地图模块以较早的 stage6i 为对照。11 月 21 日生产记录中的参考 JAR 为 `494940d5a2eebb3df760d91ef7342acb708ff32dc55520b90828001839feae8d`。还需追溯并串联后续的续传、规模扩展和限速差异，按 GPL 保留对应源码和构建材料，再对照生产参考产物。见[现有构建范围](../modules/mapsync-hybrid-server/README.md#offline-sdk-and-deterministic-build) |
 | Deferred Content Protection | Java 类已比对，两个受限纹理没有复制进仓库，完整资源产物未闭合 |
 | 历史 POI 诊断工具 | 公开源码与旧 binary 的 watchlist 配置实现存在差异；真实 UUID 不作为公开默认值 |
 | 历史 DH overlay | 定制 delta producer 可精确重现指定 overlay；完整上游递归源码重建仍单列待核 |
@@ -25,7 +24,6 @@
 | Tracks 资源 | 原创两阶段工具已对照；上游完整源码版本待核，明确保留权利的素材与完整二进制不随本次公开 |
 | Yuushya 资源 | 仅原创字段转换工具公开；作者原条款区分代码 MIT 与资源 CC-BY-NC-SA，正文/美术/原版及生成版 JAR 不在仓库；资源二次分发仍受原条款约束 |
 | 服务端资源裁剪 | 独立工具可精确重现指定 CDP/Nether 输入的裁剪；完整上游源码重建、对应源码义务、素材及后续二进制发布仍分别核查 |
-| Beta4 客户端迁移 | 已覆盖 0.3.20，两次独立构建一致，92 个运行类与交付包相同。Beta3 和 Beta4 共用的精确 MapSyncer 客户端编译输入仍需从仓库外提供。见[构建说明与校验记录](../modules/client-data-migration/README.md) |
 | Tom 运行源码 | 182 个 Java 文件可独立编译，290 个类的非调试内容与参考相符。223 个资源的复现、3 张 PNG 的权利、完整 JAR 和真实菜单验收仍未闭合。纵向保险库[源码补丁和隔离证据](../modules/server-mods/tom-storage-performance/patches/ITEM-SILO-CANDIDATE.md)单独维护 |
 | Zstd 生产帧修复 | 独立工具重现当前运行class差异；旧producer/notice/整包未精确复原，4API主站字节复核与嵌套native/完整binary发布仍有缺口 |
 | Nostalgia | 未取得修改版分发授权，修改版、派生代码和重建配方未公开；授权缺口仍保留 |
@@ -34,3 +32,7 @@
 优先核对当前运行版本的源码差异，并补无私密值的配置模板、合法输入链接和指纹。KubeJS、配方、数据包、枪包和女仆资源按实际作者及许可核实；可独立公开的自有差异和资源转换工具按组件提供。用新环境的安装与游戏行为验收验证公开材料的整合效果。
 
 旧公开仓库的归档需要先保全全部 Git 引用与发布物，并保留仍被网站引用的下载地址。对仍含唯一行为或未关闭复现缺口的旧仓库，不以“文件名相同”作为删除依据。
+
+## 已补齐的构建缺口
+
+- MapSyncer 已从固定 GPL 上游源码及原版 JAR 复建空地图快照修复、续传分包和限速改动。服务端产物与 11 月 21 日生产参考及 3.4.0-Beta1 的服务端覆盖包一致，371 个条目逐一比对。客户端产物与 3.4.0-Beta1 中的对应组件一致，307 个条目逐一比对，也是 Beta3 和 Beta4 迁移模块使用的编译输入。原版依赖按锁定记录从仓库外获取。实服吞吐与整套地图发布流程的验收独立记录。[构建与指纹](../modules/mapsync-hybrid-server/README.md#november-2026-production-server-and-client-snapshot)
