@@ -13,6 +13,14 @@ successful native-save dirty-region routing and bounded replay, source freshness
 empty-layer publication and matching map-clock metadata. The producer modifies
 only the pinned upstream classes and preserves original client classes.
 
+The November 2026 production reproduction adds the empty native MCA snapshot
+header, the server and client multipart resume changes, and configurable download
+rate limits. `production-src/ServerSyncHandlerLogic.java`,
+`production-src/SyncRequestPayload.java` and `production-src/MapSyncerCommandLogic.java`
+are modified MapSyncer source by Ruo_Chen / RuoChennn, with Motiquies changes.
+The archived client snapshot route rebuilds the shared-map changes before the
+multipart resume changes. These sources and build materials use GPL version 3.
+
 META-INF/LICENSE.txt in the original JAR is the QOS.ch/Sarl SLF4J MIT notice,
 retained as LICENSE-UPSTREAM-QOS.txt and left unchanged in rebuilt archives.
 It is not the MapSyncer GPL license. Other original archive notices stay intact.

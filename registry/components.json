@@ -78,18 +78,16 @@
       "role": "candidate-source",
       "license": "MIT; original upstream dependencies separate",
       "runtimeComparison": "92 runtime classes match the delivered 3.3.0-Beta4 client module 0.3.20",
-      "knownGaps": [
-        "The exact MapSyncer client compile input shared by Beta3 and Beta4 must be provided externally."
-      ],
+      "knownGaps": [],
       "sourceStatus": "reviewed-source-export",
       "buildStatus": "two-fresh-builds-byte-identical-with-pinned-tested-toolchain",
       "gameReleaseApproval": false
     },
     {
       "path": "modules/mapsync-hybrid-server",
-      "role": "candidate-source",
+      "role": "server-customization-source",
       "license": "GPL-3.0; upstream QOS MIT notice separately retained",
-      "runtimeComparison": "runtime classes match future stage6i server candidate; differs from existing snapshot version",
+      "runtimeComparison": "whole archives match the November 21 production server and the Beta3/Beta4 client snapshot references",
       "knownGaps": [],
       "sourceStatus": "reviewed-source-export",
       "buildStatus": "two-fresh-builds-byte-identical-with-pinned-tested-toolchain",
