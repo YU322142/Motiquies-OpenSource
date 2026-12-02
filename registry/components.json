@@ -54,6 +54,16 @@
       "gameReleaseApproval": false
     },
     {
+      "path": "modules/server-guards/dummy-damage-log-fix",
+      "role": "released-server-source",
+      "license": "MIT for first-party Mixin and tools; upstream dependencies separate",
+      "runtimeComparison": "full JAR bytes match the Motiquies 3.4.0-Beta1 server overlay member",
+      "knownGaps": [],
+      "sourceStatus": "reviewed-source-export",
+      "buildStatus": "two-fresh-builds-byte-identical-to-release-with-pinned-toolchain",
+      "gameReleaseApproval": false
+    },
+    {
       "path": "modules/restaurant-workpoint",
       "role": "candidate-source",
       "license": "BSD-3-Clause; MasterMarisa attribution retained",

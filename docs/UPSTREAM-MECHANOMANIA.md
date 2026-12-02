@@ -4,6 +4,8 @@ Motiquies 服务器的大量内容来源于 **Mechanomania**。该上游关系�
 
 [官方项目页](https://www.curseforge.com/minecraft/modpacks/mechanomania)列出的作者是 **MoePus**；[官方许可页](https://www.curseforge.com/minecraft/modpacks/mechanomania/license)在2026-11-16核查时声明 **All Rights Reserved**。这是当前公开页面的记录；准确采用的历史版本、原始整合包指纹和当时适用的条款仍需固定，不能用当前最新版代替服务器基线。
 
+Motiquies 3.4.0-Beta1 以正式使用的 Motiquies 3.3.0 为合并基线，并选择性合入 MoePus 的 Mechanomania 1.1.13.1。已核对上游公开发行包 `Mechanomania-1.1.13.1.zip`，CurseForge 项目 ID 为 `1469136`，文件 ID 为 `9169310`，原包 SHA-256 为 `c5f494dde004618f5c17e4b36e23b8afc9432418651dcd8c3a1f74bb08e5f6d7`。更早的 1.1.11.2 原包指纹仍待核对。 [官方发行页](https://www.curseforge.com/minecraft/modpacks/mechanomania/files/9169310)
+
 ## 分别登记的来源
 
 | 内容 | 处理方式 |
