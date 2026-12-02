@@ -7,9 +7,11 @@
     "JeiSharedPathMixin",
     "RejectServerPackMixin",
     "MapSyncerReloadMixin",
+    "MapSyncerPeriodicMixin",
     "MapSyncerWriteMixin",
     "FTBQuestsJeiGuardMixin",
     "QuietInsecureChatToastMixin",
+    "DhClientNoticeMixin",
     "NativeMapSaveAccess",
     "LocalMapWriteMixin",
     "LocalMapSaveMixin"
