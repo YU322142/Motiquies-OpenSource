@@ -35,4 +35,6 @@
 
 ## 已补齐的构建缺口
 
-- MapSyncer 已从固定 GPL 上游源码及原版 JAR 复建空地图快照修复、续传分包和限速改动。服务端产物与 11 月 21 日生产参考及 3.4.0-Beta1 的服务端覆盖包一致，371 个条目逐一比对。客户端产物与 3.4.0-Beta1 中的对应组件一致，307 个条目逐一比对，也是 Beta3 和 Beta4 迁移模块使用的编译输入。原版依赖按锁定记录从仓库外获取。实服吞吐与整套地图发布流程的验收独立记录。[构建与指纹](../modules/mapsync-hybrid-server/README.md#november-2026-production-server-and-client-snapshot)
+- MapSyncer 已从固定 GPL 上游源码及原版 JAR 复建空地图快照修复、续传分包和限速改动。服务端产物与 11 月 21 日生产参考及 3.4.0-Beta1 的服务端覆盖包一致，371 个条目逐一比对。客户端产物与 3.4.0-Beta1 中的对应组件一致，307 个条目逐一比对，也是 Beta3、Beta4 及 3.4.0-Beta1 迁移模块使用的锁定编译输入。原版依赖按锁定记录从仓库外获取。实服吞吐与整套地图发布流程的验收独立记录。[构建与指纹](../modules/mapsync-hybrid-server/README.md#november-2026-production-server-and-client-snapshot)
+
+- 客户端迁移 0.3.25 使用锁定的外部 SDK 独立构建，101 项的完整 JAR 与已发布 3.4.0-Beta1 及 12 月 10 日隔离候选逐字节一致。25 项合成回归通过，包含 DH 目录联接保护。此证据覆盖迁移组件，完整客户端安装和生产服重建另行验证。 [组件说明](../modules/client-data-migration/README.md) · [发布指纹与来源](../modules/client-data-migration/BETA1-PROVENANCE.json)

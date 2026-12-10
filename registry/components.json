@@ -77,12 +77,10 @@
       "path": "modules/client-data-migration",
       "role": "candidate-source",
       "license": "MIT; original upstream dependencies separate",
-      "runtimeComparison": "92 runtime classes match the delivered 3.3.0-Beta4 client module 0.3.20",
-      "knownGaps": [
-        "The 3.4.0-Beta1 migration module 0.3.25 is outside this export."
-      ],
+      "runtimeComparison": "whole 0.3.25 archive matches the published 3.4.0-Beta1 and December 10 isolated candidate",
+      "knownGaps": [],
       "sourceStatus": "reviewed-source-export",
-      "buildStatus": "two-fresh-builds-byte-identical-with-pinned-tested-toolchain",
+      "buildStatus": "whole-archive-matches-released-component-with-pinned-toolchain",
       "gameReleaseApproval": false
     },
     {
