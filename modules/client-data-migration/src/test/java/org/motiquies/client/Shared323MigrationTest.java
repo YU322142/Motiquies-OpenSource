@@ -136,7 +136,7 @@ public final class Shared323MigrationTest {
     private static void unsupportedVersions() throws Exception {
         Path target = Files.createTempDirectory("shared323-unsupported-");
         var migration = new Migration(target);
-        for (String version : java.util.List.of("3.2.4", "3.3.0", "Motiquies-3.2.3-release-extra", "unknown")) {
+        for (String version : java.util.List.of("3.2.4", "3.3.1", "Motiquies-3.2.3-release-extra", "unknown")) {
             put(target, "config/motiquies-client/previous-version.txt", version);
             check(migration.upgradeSource().isEmpty(), "Unconfirmed version must not trigger auto import: " + version);
         }
